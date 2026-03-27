@@ -373,3 +373,6 @@ terraform destroy
 ```bash
 uv run python prefect_flow.py
 ```
+## Explore the Dashboard
+
+[Click here to view the interactive dashboard](https://lookerstudio.google.com/u/0/reporting/e431e44d-dae3-41f2-a8c8-de0df2f09dea/page/p_mozpwe051d)
